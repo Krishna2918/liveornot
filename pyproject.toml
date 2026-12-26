@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liveornot"
+version = "0.1.0"
+description = "Which of the code folders on your machine are still in use?"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "the liveornot authors" }]
+
+[project.scripts]
+liveornot = "liveornot:main"
+
+[tool.setuptools]
+py-modules = ["liveornot"]
